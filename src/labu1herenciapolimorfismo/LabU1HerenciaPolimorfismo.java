@@ -25,6 +25,7 @@ public class LabU1HerenciaPolimorfismo {
         Media movie = new Movie("Titanic", "James Cameron", 180);
         Media book = new Book("Java How To Program", "Deitel", 500);
         Media music = new Music("Imagine", "John Lennon", "Rock");
+        Media game = new VideoGame("The Legend of Zelda", "Nintendo", "Switch");
 
         // TODO 25: Crea un objeto de tipo MediaLibrary llamado mediaLibrary
         MediaLibrary mediaLibrary = new MediaLibrary();
@@ -36,6 +37,8 @@ public class LabU1HerenciaPolimorfismo {
         mediaLibrary.addLibrary(movie);
         mediaLibrary.addLibrary(book);
         mediaLibrary.addLibrary(music);
+        mediaLibrary.addLibrary(game);
+
 
         // TODO 27: Ahora llama al método playAllItems del objeto mediaLibrary
         // para poner en play todos tus medios o items
